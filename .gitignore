@@ -1,0 +1,44 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and service configuration
+.env
+.env.*
+.kaggle/
+.codex/
+kaggle.json
+access_token
+credentials.json
+auth.json
+
+# Downloaded data, weights, and run products
+data/
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.parquet
+*.log
+*.tmp
+*.part
+*.zip
+
+# Frozen research artifacts are tracked
+results/*
+!results/analysis/
+!results/baselines/
+!results/final/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1522 @@
+{
+  "configuration": {
+    "version": 1,
+    "data_revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+    "seed": 42,
+    "depths": [
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  "selected": {
+    "method": "multistep",
+    "k": 20,
+    "selection_split": "validation"
+  },
+  "validation": {
+    "tfidf": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 587,
+            "total": 883,
+            "rate": 0.6647791619479049
+          },
+          "evidence_recall_micro": {
+            "correct": 1098,
+            "total": 1513,
+            "rate": 0.7257105089226702
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 337,
+            "total": 523,
+            "rate": 0.6443594646271511
+          },
+          "evidence_recall_micro": {
+            "correct": 643,
+            "total": 887,
+            "rate": 0.7249154453213078
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 250,
+            "total": 360,
+            "rate": 0.6944444444444444
+          },
+          "evidence_recall_micro": {
+            "correct": 455,
+            "total": 626,
+            "rate": 0.7268370607028753
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 203,
+            "total": 287,
+            "rate": 0.7073170731707317
+          },
+          "evidence_recall_micro": {
+            "correct": 347,
+            "total": 463,
+            "rate": 0.7494600431965442
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 47,
+            "total": 73,
+            "rate": 0.6438356164383562
+          },
+          "evidence_recall_micro": {
+            "correct": 108,
+            "total": 163,
+            "rate": 0.6625766871165644
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 743,
+            "total": 883,
+            "rate": 0.8414496036240091
+          },
+          "evidence_recall_micro": {
+            "correct": 1317,
+            "total": 1513,
+            "rate": 0.8704560475875743
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 433,
+            "total": 523,
+            "rate": 0.8279158699808795
+          },
+          "evidence_recall_micro": {
+            "correct": 775,
+            "total": 887,
+            "rate": 0.8737316798196166
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 310,
+            "total": 360,
+            "rate": 0.8611111111111112
+          },
+          "evidence_recall_micro": {
+            "correct": 542,
+            "total": 626,
+            "rate": 0.865814696485623
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 254,
+            "total": 287,
+            "rate": 0.8850174216027874
+          },
+          "evidence_recall_micro": {
+            "correct": 413,
+            "total": 463,
+            "rate": 0.8920086393088553
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 56,
+            "total": 73,
+            "rate": 0.7671232876712328
+          },
+          "evidence_recall_micro": {
+            "correct": 129,
+            "total": 163,
+            "rate": 0.7914110429447853
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 806,
+            "total": 883,
+            "rate": 0.912797281993205
+          },
+          "evidence_recall_micro": {
+            "correct": 1405,
+            "total": 1513,
+            "rate": 0.9286186384666226
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 472,
+            "total": 523,
+            "rate": 0.9024856596558317
+          },
+          "evidence_recall_micro": {
+            "correct": 828,
+            "total": 887,
+            "rate": 0.9334836527621195
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 334,
+            "total": 360,
+            "rate": 0.9277777777777778
+          },
+          "evidence_recall_micro": {
+            "correct": 577,
+            "total": 626,
+            "rate": 0.9217252396166135
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 271,
+            "total": 287,
+            "rate": 0.9442508710801394
+          },
+          "evidence_recall_micro": {
+            "correct": 438,
+            "total": 463,
+            "rate": 0.9460043196544277
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 63,
+            "total": 73,
+            "rate": 0.863013698630137
+          },
+          "evidence_recall_micro": {
+            "correct": 139,
+            "total": 163,
+            "rate": 0.852760736196319
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 838,
+            "total": 883,
+            "rate": 0.9490373725934315
+          },
+          "evidence_recall_micro": {
+            "correct": 1453,
+            "total": 1513,
+            "rate": 0.9603436880370125
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 492,
+            "total": 523,
+            "rate": 0.9407265774378585
+          },
+          "evidence_recall_micro": {
+            "correct": 853,
+            "total": 887,
+            "rate": 0.9616685456595265
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 346,
+            "total": 360,
+            "rate": 0.9611111111111111
+          },
+          "evidence_recall_micro": {
+            "correct": 600,
+            "total": 626,
+            "rate": 0.9584664536741214
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 277,
+            "total": 287,
+            "rate": 0.9651567944250871
+          },
+          "evidence_recall_micro": {
+            "correct": 447,
+            "total": 463,
+            "rate": 0.9654427645788337
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 69,
+            "total": 73,
+            "rate": 0.9452054794520548
+          },
+          "evidence_recall_micro": {
+            "correct": 153,
+            "total": 163,
+            "rate": 0.9386503067484663
+          }
+        }
+      }
+    },
+    "supervised": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 702,
+            "total": 883,
+            "rate": 0.7950169875424689
+          },
+          "evidence_recall_micro": {
+            "correct": 1291,
+            "total": 1513,
+            "rate": 0.8532716457369465
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 428,
+            "total": 523,
+            "rate": 0.8183556405353728
+          },
+          "evidence_recall_micro": {
+            "correct": 775,
+            "total": 887,
+            "rate": 0.8737316798196166
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 274,
+            "total": 360,
+            "rate": 0.7611111111111111
+          },
+          "evidence_recall_micro": {
+            "correct": 516,
+            "total": 626,
+            "rate": 0.8242811501597445
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 225,
+            "total": 287,
+            "rate": 0.7839721254355401
+          },
+          "evidence_recall_micro": {
+            "correct": 385,
+            "total": 463,
+            "rate": 0.8315334773218143
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 49,
+            "total": 73,
+            "rate": 0.6712328767123288
+          },
+          "evidence_recall_micro": {
+            "correct": 131,
+            "total": 163,
+            "rate": 0.803680981595092
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 815,
+            "total": 883,
+            "rate": 0.9229898074745186
+          },
+          "evidence_recall_micro": {
+            "correct": 1433,
+            "total": 1513,
+            "rate": 0.9471249173826835
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 484,
+            "total": 523,
+            "rate": 0.9254302103250478
+          },
+          "evidence_recall_micro": {
+            "correct": 844,
+            "total": 887,
+            "rate": 0.95152198421646
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 331,
+            "total": 360,
+            "rate": 0.9194444444444444
+          },
+          "evidence_recall_micro": {
+            "correct": 589,
+            "total": 626,
+            "rate": 0.9408945686900958
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 267,
+            "total": 287,
+            "rate": 0.9303135888501742
+          },
+          "evidence_recall_micro": {
+            "correct": 435,
+            "total": 463,
+            "rate": 0.9395248380129589
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 64,
+            "total": 73,
+            "rate": 0.8767123287671232
+          },
+          "evidence_recall_micro": {
+            "correct": 154,
+            "total": 163,
+            "rate": 0.9447852760736196
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 847,
+            "total": 883,
+            "rate": 0.9592298980747452
+          },
+          "evidence_recall_micro": {
+            "correct": 1467,
+            "total": 1513,
+            "rate": 0.969596827495043
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 502,
+            "total": 523,
+            "rate": 0.9598470363288719
+          },
+          "evidence_recall_micro": {
+            "correct": 863,
+            "total": 887,
+            "rate": 0.9729425028184893
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 345,
+            "total": 360,
+            "rate": 0.9583333333333334
+          },
+          "evidence_recall_micro": {
+            "correct": 604,
+            "total": 626,
+            "rate": 0.9648562300319489
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 277,
+            "total": 287,
+            "rate": 0.9651567944250871
+          },
+          "evidence_recall_micro": {
+            "correct": 446,
+            "total": 463,
+            "rate": 0.9632829373650108
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 68,
+            "total": 73,
+            "rate": 0.9315068493150684
+          },
+          "evidence_recall_micro": {
+            "correct": 158,
+            "total": 163,
+            "rate": 0.9693251533742331
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 857,
+            "total": 883,
+            "rate": 0.970554926387316
+          },
+          "evidence_recall_micro": {
+            "correct": 1483,
+            "total": 1513,
+            "rate": 0.9801718440185063
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 509,
+            "total": 523,
+            "rate": 0.9732313575525813
+          },
+          "evidence_recall_micro": {
+            "correct": 871,
+            "total": 887,
+            "rate": 0.9819616685456595
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 348,
+            "total": 360,
+            "rate": 0.9666666666666667
+          },
+          "evidence_recall_micro": {
+            "correct": 612,
+            "total": 626,
+            "rate": 0.9776357827476039
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 279,
+            "total": 287,
+            "rate": 0.9721254355400697
+          },
+          "evidence_recall_micro": {
+            "correct": 453,
+            "total": 463,
+            "rate": 0.978401727861771
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 69,
+            "total": 73,
+            "rate": 0.9452054794520548
+          },
+          "evidence_recall_micro": {
+            "correct": 159,
+            "total": 163,
+            "rate": 0.9754601226993865
+          }
+        }
+      }
+    },
+    "multistep": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 741,
+            "total": 883,
+            "rate": 0.8391845979614949
+          },
+          "evidence_recall_micro": {
+            "correct": 1335,
+            "total": 1513,
+            "rate": 0.8823529411764706
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 451,
+            "total": 523,
+            "rate": 0.8623326959847036
+          },
+          "evidence_recall_micro": {
+            "correct": 803,
+            "total": 887,
+            "rate": 0.9052987598647125
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 290,
+            "total": 360,
+            "rate": 0.8055555555555556
+          },
+          "evidence_recall_micro": {
+            "correct": 532,
+            "total": 626,
+            "rate": 0.8498402555910544
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 236,
+            "total": 287,
+            "rate": 0.8222996515679443
+          },
+          "evidence_recall_micro": {
+            "correct": 397,
+            "total": 463,
+            "rate": 0.857451403887689
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 54,
+            "total": 73,
+            "rate": 0.7397260273972602
+          },
+          "evidence_recall_micro": {
+            "correct": 135,
+            "total": 163,
+            "rate": 0.8282208588957055
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 830,
+            "total": 883,
+            "rate": 0.9399773499433749
+          },
+          "evidence_recall_micro": {
+            "correct": 1447,
+            "total": 1513,
+            "rate": 0.9563780568407139
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 492,
+            "total": 523,
+            "rate": 0.9407265774378585
+          },
+          "evidence_recall_micro": {
+            "correct": 852,
+            "total": 887,
+            "rate": 0.9605411499436303
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 338,
+            "total": 360,
+            "rate": 0.9388888888888889
+          },
+          "evidence_recall_micro": {
+            "correct": 595,
+            "total": 626,
+            "rate": 0.950479233226837
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 268,
+            "total": 287,
+            "rate": 0.9337979094076655
+          },
+          "evidence_recall_micro": {
+            "correct": 435,
+            "total": 463,
+            "rate": 0.9395248380129589
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 70,
+            "total": 73,
+            "rate": 0.958904109589041
+          },
+          "evidence_recall_micro": {
+            "correct": 160,
+            "total": 163,
+            "rate": 0.9815950920245399
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 854,
+            "total": 883,
+            "rate": 0.9671574178935447
+          },
+          "evidence_recall_micro": {
+            "correct": 1480,
+            "total": 1513,
+            "rate": 0.9781890284203569
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 507,
+            "total": 523,
+            "rate": 0.9694072657743786
+          },
+          "evidence_recall_micro": {
+            "correct": 869,
+            "total": 887,
+            "rate": 0.979706877113867
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 347,
+            "total": 360,
+            "rate": 0.9638888888888889
+          },
+          "evidence_recall_micro": {
+            "correct": 611,
+            "total": 626,
+            "rate": 0.9760383386581469
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 276,
+            "total": 287,
+            "rate": 0.9616724738675958
+          },
+          "evidence_recall_micro": {
+            "correct": 450,
+            "total": 463,
+            "rate": 0.9719222462203023
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 71,
+            "total": 73,
+            "rate": 0.9726027397260274
+          },
+          "evidence_recall_micro": {
+            "correct": 161,
+            "total": 163,
+            "rate": 0.9877300613496932
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 867,
+            "total": 883,
+            "rate": 0.9818799546998868
+          },
+          "evidence_recall_micro": {
+            "correct": 1496,
+            "total": 1513,
+            "rate": 0.9887640449438202
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 513,
+            "total": 523,
+            "rate": 0.9808795411089866
+          },
+          "evidence_recall_micro": {
+            "correct": 876,
+            "total": 887,
+            "rate": 0.9875986471251409
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 354,
+            "total": 360,
+            "rate": 0.9833333333333333
+          },
+          "evidence_recall_micro": {
+            "correct": 620,
+            "total": 626,
+            "rate": 0.9904153354632588
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 281,
+            "total": 287,
+            "rate": 0.9790940766550522
+          },
+          "evidence_recall_micro": {
+            "correct": 457,
+            "total": 463,
+            "rate": 0.9870410367170627
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 73,
+            "total": 73,
+            "rate": 1.0
+          },
+          "evidence_recall_micro": {
+            "correct": 163,
+            "total": 163,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  },
+  "holdout": {
+    "tfidf": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 554,
+            "total": 827,
+            "rate": 0.6698911729141476
+          },
+          "evidence_recall_micro": {
+            "correct": 979,
+            "total": 1363,
+            "rate": 0.7182685253118122
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 288,
+            "total": 469,
+            "rate": 0.6140724946695096
+          },
+          "evidence_recall_micro": {
+            "correct": 573,
+            "total": 814,
+            "rate": 0.7039312039312039
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 266,
+            "total": 358,
+            "rate": 0.7430167597765364
+          },
+          "evidence_recall_micro": {
+            "correct": 406,
+            "total": 549,
+            "rate": 0.7395264116575592
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 220,
+            "total": 296,
+            "rate": 0.7432432432432432
+          },
+          "evidence_recall_micro": {
+            "correct": 324,
+            "total": 435,
+            "rate": 0.7448275862068966
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 46,
+            "total": 62,
+            "rate": 0.7419354838709677
+          },
+          "evidence_recall_micro": {
+            "correct": 82,
+            "total": 114,
+            "rate": 0.7192982456140351
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 671,
+            "total": 827,
+            "rate": 0.81136638452237
+          },
+          "evidence_recall_micro": {
+            "correct": 1151,
+            "total": 1363,
+            "rate": 0.8444607483492297
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 368,
+            "total": 469,
+            "rate": 0.7846481876332623
+          },
+          "evidence_recall_micro": {
+            "correct": 685,
+            "total": 814,
+            "rate": 0.8415233415233415
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 303,
+            "total": 358,
+            "rate": 0.8463687150837989
+          },
+          "evidence_recall_micro": {
+            "correct": 466,
+            "total": 549,
+            "rate": 0.848816029143898
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 249,
+            "total": 296,
+            "rate": 0.8412162162162162
+          },
+          "evidence_recall_micro": {
+            "correct": 371,
+            "total": 435,
+            "rate": 0.8528735632183908
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 54,
+            "total": 62,
+            "rate": 0.8709677419354839
+          },
+          "evidence_recall_micro": {
+            "correct": 95,
+            "total": 114,
+            "rate": 0.8333333333333334
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 729,
+            "total": 827,
+            "rate": 0.8814993954050786
+          },
+          "evidence_recall_micro": {
+            "correct": 1233,
+            "total": 1363,
+            "rate": 0.9046221570066031
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 402,
+            "total": 469,
+            "rate": 0.8571428571428571
+          },
+          "evidence_recall_micro": {
+            "correct": 728,
+            "total": 814,
+            "rate": 0.8943488943488943
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 327,
+            "total": 358,
+            "rate": 0.9134078212290503
+          },
+          "evidence_recall_micro": {
+            "correct": 505,
+            "total": 549,
+            "rate": 0.9198542805100182
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 271,
+            "total": 296,
+            "rate": 0.9155405405405406
+          },
+          "evidence_recall_micro": {
+            "correct": 406,
+            "total": 435,
+            "rate": 0.9333333333333333
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 56,
+            "total": 62,
+            "rate": 0.9032258064516129
+          },
+          "evidence_recall_micro": {
+            "correct": 99,
+            "total": 114,
+            "rate": 0.868421052631579
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 773,
+            "total": 827,
+            "rate": 0.9347037484885127
+          },
+          "evidence_recall_micro": {
+            "correct": 1292,
+            "total": 1363,
+            "rate": 0.9479090242112986
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 429,
+            "total": 469,
+            "rate": 0.9147121535181236
+          },
+          "evidence_recall_micro": {
+            "correct": 763,
+            "total": 814,
+            "rate": 0.9373464373464373
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 344,
+            "total": 358,
+            "rate": 0.9608938547486033
+          },
+          "evidence_recall_micro": {
+            "correct": 529,
+            "total": 549,
+            "rate": 0.9635701275045537
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 286,
+            "total": 296,
+            "rate": 0.9662162162162162
+          },
+          "evidence_recall_micro": {
+            "correct": 425,
+            "total": 435,
+            "rate": 0.9770114942528736
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 58,
+            "total": 62,
+            "rate": 0.9354838709677419
+          },
+          "evidence_recall_micro": {
+            "correct": 104,
+            "total": 114,
+            "rate": 0.9122807017543859
+          }
+        }
+      }
+    },
+    "supervised": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 665,
+            "total": 827,
+            "rate": 0.8041112454655381
+          },
+          "evidence_recall_micro": {
+            "correct": 1164,
+            "total": 1363,
+            "rate": 0.8539985326485693
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 367,
+            "total": 469,
+            "rate": 0.7825159914712153
+          },
+          "evidence_recall_micro": {
+            "correct": 686,
+            "total": 814,
+            "rate": 0.8427518427518428
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 298,
+            "total": 358,
+            "rate": 0.8324022346368715
+          },
+          "evidence_recall_micro": {
+            "correct": 478,
+            "total": 549,
+            "rate": 0.8706739526411658
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 246,
+            "total": 296,
+            "rate": 0.831081081081081
+          },
+          "evidence_recall_micro": {
+            "correct": 378,
+            "total": 435,
+            "rate": 0.8689655172413793
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 52,
+            "total": 62,
+            "rate": 0.8387096774193549
+          },
+          "evidence_recall_micro": {
+            "correct": 100,
+            "total": 114,
+            "rate": 0.8771929824561403
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 749,
+            "total": 827,
+            "rate": 0.905683192261185
+          },
+          "evidence_recall_micro": {
+            "correct": 1277,
+            "total": 1363,
+            "rate": 0.9369038884812912
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 414,
+            "total": 469,
+            "rate": 0.8827292110874201
+          },
+          "evidence_recall_micro": {
+            "correct": 753,
+            "total": 814,
+            "rate": 0.9250614250614251
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 335,
+            "total": 358,
+            "rate": 0.9357541899441341
+          },
+          "evidence_recall_micro": {
+            "correct": 524,
+            "total": 549,
+            "rate": 0.9544626593806922
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 278,
+            "total": 296,
+            "rate": 0.9391891891891891
+          },
+          "evidence_recall_micro": {
+            "correct": 417,
+            "total": 435,
+            "rate": 0.9586206896551724
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 57,
+            "total": 62,
+            "rate": 0.9193548387096774
+          },
+          "evidence_recall_micro": {
+            "correct": 107,
+            "total": 114,
+            "rate": 0.9385964912280702
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 782,
+            "total": 827,
+            "rate": 0.9455864570737605
+          },
+          "evidence_recall_micro": {
+            "correct": 1315,
+            "total": 1363,
+            "rate": 0.9647835656639765
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 436,
+            "total": 469,
+            "rate": 0.929637526652452
+          },
+          "evidence_recall_micro": {
+            "correct": 778,
+            "total": 814,
+            "rate": 0.9557739557739557
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 346,
+            "total": 358,
+            "rate": 0.9664804469273743
+          },
+          "evidence_recall_micro": {
+            "correct": 537,
+            "total": 549,
+            "rate": 0.9781420765027322
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 285,
+            "total": 296,
+            "rate": 0.9628378378378378
+          },
+          "evidence_recall_micro": {
+            "correct": 424,
+            "total": 435,
+            "rate": 0.9747126436781609
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 61,
+            "total": 62,
+            "rate": 0.9838709677419355
+          },
+          "evidence_recall_micro": {
+            "correct": 113,
+            "total": 114,
+            "rate": 0.9912280701754386
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 799,
+            "total": 827,
+            "rate": 0.966142684401451
+          },
+          "evidence_recall_micro": {
+            "correct": 1332,
+            "total": 1363,
+            "rate": 0.9772560528246516
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 449,
+            "total": 469,
+            "rate": 0.9573560767590619
+          },
+          "evidence_recall_micro": {
+            "correct": 791,
+            "total": 814,
+            "rate": 0.9717444717444718
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 350,
+            "total": 358,
+            "rate": 0.9776536312849162
+          },
+          "evidence_recall_micro": {
+            "correct": 541,
+            "total": 549,
+            "rate": 0.9854280510018215
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 289,
+            "total": 296,
+            "rate": 0.9763513513513513
+          },
+          "evidence_recall_micro": {
+            "correct": 428,
+            "total": 435,
+            "rate": 0.9839080459770115
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 61,
+            "total": 62,
+            "rate": 0.9838709677419355
+          },
+          "evidence_recall_micro": {
+            "correct": 113,
+            "total": 114,
+            "rate": 0.9912280701754386
+          }
+        }
+      }
+    },
+    "multistep": {
+      "5": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 678,
+            "total": 827,
+            "rate": 0.8198307134220073
+          },
+          "evidence_recall_micro": {
+            "correct": 1188,
+            "total": 1363,
+            "rate": 0.871606749816581
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 377,
+            "total": 469,
+            "rate": 0.8038379530916845
+          },
+          "evidence_recall_micro": {
+            "correct": 708,
+            "total": 814,
+            "rate": 0.8697788697788698
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 301,
+            "total": 358,
+            "rate": 0.840782122905028
+          },
+          "evidence_recall_micro": {
+            "correct": 480,
+            "total": 549,
+            "rate": 0.8743169398907104
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 247,
+            "total": 296,
+            "rate": 0.8344594594594594
+          },
+          "evidence_recall_micro": {
+            "correct": 378,
+            "total": 435,
+            "rate": 0.8689655172413793
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 54,
+            "total": 62,
+            "rate": 0.8709677419354839
+          },
+          "evidence_recall_micro": {
+            "correct": 102,
+            "total": 114,
+            "rate": 0.8947368421052632
+          }
+        }
+      },
+      "10": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 772,
+            "total": 827,
+            "rate": 0.9334945586457074
+          },
+          "evidence_recall_micro": {
+            "correct": 1300,
+            "total": 1363,
+            "rate": 0.9537784299339692
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 431,
+            "total": 469,
+            "rate": 0.9189765458422174
+          },
+          "evidence_recall_micro": {
+            "correct": 770,
+            "total": 814,
+            "rate": 0.9459459459459459
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 341,
+            "total": 358,
+            "rate": 0.952513966480447
+          },
+          "evidence_recall_micro": {
+            "correct": 530,
+            "total": 549,
+            "rate": 0.9653916211293261
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 281,
+            "total": 296,
+            "rate": 0.9493243243243243
+          },
+          "evidence_recall_micro": {
+            "correct": 419,
+            "total": 435,
+            "rate": 0.9632183908045977
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 60,
+            "total": 62,
+            "rate": 0.967741935483871
+          },
+          "evidence_recall_micro": {
+            "correct": 111,
+            "total": 114,
+            "rate": 0.9736842105263158
+          }
+        }
+      },
+      "15": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 796,
+            "total": 827,
+            "rate": 0.9625151148730351
+          },
+          "evidence_recall_micro": {
+            "correct": 1328,
+            "total": 1363,
+            "rate": 0.9743213499633162
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 444,
+            "total": 469,
+            "rate": 0.9466950959488273
+          },
+          "evidence_recall_micro": {
+            "correct": 785,
+            "total": 814,
+            "rate": 0.9643734643734644
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 352,
+            "total": 358,
+            "rate": 0.9832402234636871
+          },
+          "evidence_recall_micro": {
+            "correct": 543,
+            "total": 549,
+            "rate": 0.9890710382513661
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 291,
+            "total": 296,
+            "rate": 0.9831081081081081
+          },
+          "evidence_recall_micro": {
+            "correct": 430,
+            "total": 435,
+            "rate": 0.9885057471264368
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 61,
+            "total": 62,
+            "rate": 0.9838709677419355
+          },
+          "evidence_recall_micro": {
+            "correct": 113,
+            "total": 114,
+            "rate": 0.9912280701754386
+          }
+        }
+      },
+      "20": {
+        "all": {
+          "full_gold_coverage": {
+            "correct": 813,
+            "total": 827,
+            "rate": 0.9830713422007256
+          },
+          "evidence_recall_micro": {
+            "correct": 1348,
+            "total": 1363,
+            "rate": 0.9889948642699926
+          }
+        },
+        "1": {
+          "full_gold_coverage": {
+            "correct": 457,
+            "total": 469,
+            "rate": 0.9744136460554371
+          },
+          "evidence_recall_micro": {
+            "correct": 801,
+            "total": 814,
+            "rate": 0.984029484029484
+          }
+        },
+        "2+": {
+          "full_gold_coverage": {
+            "correct": 356,
+            "total": 358,
+            "rate": 0.994413407821229
+          },
+          "evidence_recall_micro": {
+            "correct": 547,
+            "total": 549,
+            "rate": 0.9963570127504554
+          }
+        },
+        "2": {
+          "full_gold_coverage": {
+            "correct": 294,
+            "total": 296,
+            "rate": 0.9932432432432432
+          },
+          "evidence_recall_micro": {
+            "correct": 433,
+            "total": 435,
+            "rate": 0.9954022988505747
+          }
+        },
+        "3+": {
+          "full_gold_coverage": {
+            "correct": 62,
+            "total": 62,
+            "rate": 1.0
+          },
+          "evidence_recall_micro": {
+            "correct": 114,
+            "total": 114,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  }
+}

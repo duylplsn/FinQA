@@ -1,0 +1,15 @@
+{
+  "id": "DVN/2007/page_58.pdf-2",
+  "cells": [
+    "T[3,4]",
+    "T[5,4]"
+  ],
+  "values": [
+    60.0,
+    243.0
+  ],
+  "python_percent": 24.691358024691358,
+  "display_percent": "24.69%",
+  "answer": "24.69%",
+  "gold_program": "divide(60, 243), multiply(#0, const_100)"
+}

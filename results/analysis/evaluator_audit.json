@@ -1,0 +1,32 @@
+{
+  "official_executed": {
+    "correct": 883,
+    "total": 883,
+    "rate": 1.0
+  },
+  "official_exact": {
+    "correct": 883,
+    "total": 883,
+    "rate": 1.0
+  },
+  "official_tolerance": {
+    "correct": 883,
+    "total": 883,
+    "rate": 1.0
+  },
+  "local_agreement": {
+    "correct": 883,
+    "total": 883,
+    "rate": 1.0
+  },
+  "mirror_exact": {
+    "correct": 806,
+    "total": 883,
+    "rate": 0.912797281993205
+  },
+  "mirror_tolerance": {
+    "correct": 883,
+    "total": 883,
+    "rate": 1.0
+  }
+}

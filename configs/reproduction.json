@@ -1,0 +1,82 @@
+{
+  "working_directory": "repository root",
+  "install": {
+    "analysis": "python -m pip install -r requirements.txt",
+    "models": "python -m pip install -r requirements-llm.txt"
+  },
+  "pipeline": {
+    "dataset_eda_execution": "src/finqa_core.py",
+    "retrieval_and_metrics": [
+      "src/finqa_metrics.py",
+      "src/finqa_retrieval_study.py"
+    ],
+    "fine_tuning_and_inference": "src/finqa_llm.py",
+    "preliminary_study": "src/run_finqa.py",
+    "final_study": "src/run_project.py",
+    "external_reference": "src/finqa_reference.py"
+  },
+  "commands": {
+    "eda_retrieval_and_evaluator_audit": "python src/run_finqa.py cpu",
+    "historical_zero_shot": "python src/run_finqa.py baseline --device cpu --batch-size 2 --output results/baseline_cpu",
+    "historical_program_pilot": "python src/run_finqa.py pilot --device cuda",
+    "historical_lora_1600": "python src/run_finqa.py lora --device cuda",
+    "historical_step_aware_1600": "python src/run_finqa.py final --device cuda",
+    "retrieval_study": "python src/finqa_retrieval_study.py",
+    "final_study": "python src/run_project.py all --device cuda",
+    "external_reference_validation12": "python src/finqa_reference.py --split validation --limit 12"
+  },
+  "data": {
+    "source": "https://github.com/czyssrs/FinQA",
+    "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+    "automatic_download_directory": "data/",
+    "official_evaluator": "https://raw.githubusercontent.com/czyssrs/FinQA/0f16e2867befa6840783e58be38c9efb9229d742/code/evaluate/evaluate.py",
+    "official_evaluator_sha256": "845cd131cab843eceff256cf6d392978cc470a7da4a80107beb56027fdca5c13",
+    "audit_only_validation_mirror": "https://huggingface.co/datasets/bevaya/FinQA/resolve/3d6a736bc67e06bc15fbf3618d88204a57c5b25e/data/validation-00000-of-00001.parquet",
+    "main_split_manifest": "configs/final/benchmark_ids.json",
+    "preliminary_split_manifest": "configs/baselines/split_ids.json"
+  },
+  "final_experiment": {
+    "notebook": "notebooks/FinQA_Kaggle_v1.ipynb",
+    "notebook_version": 1,
+    "accelerator": "NVIDIA Tesla T4",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "seed": 42,
+    "evaluation": "official_finqa_exact",
+    "result_summary": "results/final/project_results.json",
+    "validation_selection_field": "selection",
+    "report": "results/final/bao_cao_du_an.md",
+    "training_metrics": "Epoch-level loss and aggregate diagnostics; per-update trainer logs omitted"
+  },
+  "external_reference_assets_windows": {
+    "directory": "data/reference/",
+    "download": {
+      "Qwen3-4B-Q4_K_M.gguf": {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+        "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5"
+      },
+      "llama-bin.zip": {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12864/llama-b12864-bin-win-cpu-x64.zip",
+        "sha256": "758fc7c4e1d1e80e5657367c4327673045972b1d92687c6293889577c01261f0",
+        "extract_to": "llama-bin/"
+      },
+      "llama-source.zip": {
+        "url": "https://codeload.github.com/ggml-org/llama.cpp/zip/refs/tags/b12864",
+        "sha256": "8eed2bc7f6dc68a164931d748401fba410ad18a1f19b956474ec48c42504be4d",
+        "extract_to": "llama-source/"
+      },
+      "adapter/adapter_config.json": {
+        "url": "https://huggingface.co/Tanatas298/qwen3-4b-finqa-lora/resolve/6e5e8ee0981257b556bd881037aecfd9ff97e497/adapter_config.json"
+      },
+      "adapter/adapter_model.safetensors": {
+        "url": "https://huggingface.co/Tanatas298/qwen3-4b-finqa-lora/resolve/6e5e8ee0981257b556bd881037aecfd9ff97e497/adapter_model.safetensors",
+        "sha256": "7911ab392bcfea8e2e8abcc2651d1deb2f75078ebb360a2a73758cc47620c6d6"
+      },
+      "base/config.json": {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/config.json",
+        "sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a"
+      }
+    },
+    "convert_adapter": "python data/reference/llama-source/llama.cpp-b12864/convert_lora_to_gguf.py --base data/reference/base --outfile data/reference/finqa_adapter.gguf --outtype f16 data/reference/adapter"
+  }
+}

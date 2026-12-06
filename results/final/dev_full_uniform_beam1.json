@@ -1,0 +1,120 @@
+{
+  "correct": {
+    "correct": 113,
+    "total": 160,
+    "rate": 0.70625
+  },
+  "exact": {
+    "correct": 113,
+    "total": 160,
+    "rate": 0.70625
+  },
+  "executed": {
+    "correct": 159,
+    "total": 160,
+    "rate": 0.99375
+  },
+  "program_exact": {
+    "correct": 102,
+    "total": 160,
+    "rate": 0.6375
+  },
+  "full_evidence": {
+    "correct": 157,
+    "total": 160,
+    "rate": 0.98125
+  },
+  "hit_generation_limit": {
+    "correct": 0,
+    "total": 160,
+    "rate": 0.0
+  },
+  "by_steps": {
+    "1": {
+      "accuracy": {
+        "correct": 67,
+        "total": 89,
+        "rate": 0.7528089887640449
+      },
+      "under_generation": {
+        "correct": 0,
+        "total": 89,
+        "rate": 0.0
+      }
+    },
+    "2": {
+      "accuracy": {
+        "correct": 42,
+        "total": 60,
+        "rate": 0.7
+      },
+      "under_generation": {
+        "correct": 12,
+        "total": 60,
+        "rate": 0.2
+      }
+    },
+    "3+": {
+      "accuracy": {
+        "correct": 4,
+        "total": 11,
+        "rate": 0.36363636363636365
+      },
+      "under_generation": {
+        "correct": 7,
+        "total": 11,
+        "rate": 0.6363636363636364
+      }
+    },
+    "2+": {
+      "accuracy": {
+        "correct": 46,
+        "total": 71,
+        "rate": 0.647887323943662
+      },
+      "under_generation": {
+        "correct": 19,
+        "total": 71,
+        "rate": 0.2676056338028169
+      }
+    }
+  },
+  "gold_step_distribution": {
+    "1": 89,
+    "2": 60,
+    "3": 8,
+    "4": 1,
+    "5": 2
+  },
+  "predicted_step_distribution": {
+    "1": 96,
+    "2": 56,
+    "3": 5,
+    "5": 2,
+    "4": 1
+  },
+  "error_counts": {
+    "too_few_steps": 18,
+    "too_many_steps": 6,
+    "wrong_operands_or_references": 15,
+    "wrong_operations": 7,
+    "execution_or_validation_error": 1
+  },
+  "length_errors": {
+    "fewer": 18,
+    "more": 6,
+    "equal": 23
+  },
+  "full_evidence_errors": {
+    "total": 45,
+    "different_operation_sequence": 30,
+    "same_operation_sequence": 15,
+    "details": {
+      "too_few_steps": 18,
+      "too_many_steps": 6,
+      "wrong_operations": 6,
+      "wrong_operands_or_references": 14,
+      "execution_or_validation_error": 1
+    }
+  }
+}

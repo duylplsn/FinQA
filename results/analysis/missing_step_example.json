@@ -1,0 +1,8 @@
+{
+  "id": "DRE/2012/page_40.pdf-1",
+  "question": "what was the percentage reduction second generation tenant improvements",
+  "gold_program": "subtract(26643, 50079), divide(#0, 50079)",
+  "gold_result": -0.46798,
+  "reported_program": "subtract(50079, 26643)",
+  "reported_program_result": 23436.0
+}

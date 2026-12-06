@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "model": "data/qwen",
+  "batch_size": 2,
+  "epochs": 2,
+  "train_size": 1600,
+  "gradient_accumulation": 8,
+  "max_prompt": 1536,
+  "new_tokens": 160,
+  "limit": null,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "data_revision": "0f16e2867befa6840783e58be38c9efb9229d742"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "DVN/2007/page_58.pdf-2",
+  "prediction": "NUMERATOR: T[3,4]\nDENOMINATOR: T[5,4]",
+  "answer": "24.69%",
+  "values": [
+    60.0,
+    243.0
+  ],
+  "display_percent": "24.69%"
+}

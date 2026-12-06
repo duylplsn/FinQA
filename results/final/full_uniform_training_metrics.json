@@ -1,0 +1,36 @@
+{
+  "samples_per_epoch": 6251,
+  "unique_samples": 6251,
+  "source_step_counts": {
+    "2": 2013,
+    "4": 94,
+    "1": 3717,
+    "3": 331,
+    "5": 90,
+    "6": 6
+  },
+  "training_step_counts": {
+    "2": 2013,
+    "4": 94,
+    "1": 3717,
+    "3": 331,
+    "5": 90,
+    "6": 6
+  },
+  "max_target_tokens": 67,
+  "targets_over_generation_budget": 0,
+  "targets_truncated": 0,
+  "prompts_with_dropped_evidence": 51,
+  "epoch_loss": [
+    {
+      "epoch": 1,
+      "optimizer_steps_logged": 782,
+      "mean_logged_loss": 0.17048299232736572
+    },
+    {
+      "epoch": 2,
+      "optimizer_steps_logged": 780,
+      "mean_logged_loss": 0.07363166666666666
+    }
+  ]
+}

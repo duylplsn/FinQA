@@ -1,0 +1,34 @@
+{
+  "examples_per_epoch": 1600,
+  "requested_generation_budget": 160,
+  "tokenizer": "data/qwen",
+  "seed": 42,
+  "control": {
+    "unique_examples": 1600,
+    "step_distribution": {
+      "1": 973,
+      "2": 490,
+      "3": 87,
+      "4": 19,
+      "5": 30,
+      "6": 1
+    },
+    "max_target_tokens_including_eos": 64,
+    "targets_exceeding_80_tokens": 0,
+    "targets_exceeding_requested_budget": 0
+  },
+  "step_aware": {
+    "unique_examples": 953,
+    "step_distribution": {
+      "1": 605,
+      "2": 610,
+      "3": 256,
+      "4": 57,
+      "5": 71,
+      "6": 1
+    },
+    "max_target_tokens_including_eos": 64,
+    "targets_exceeding_80_tokens": 0,
+    "targets_exceeding_requested_budget": 0
+  }
+}

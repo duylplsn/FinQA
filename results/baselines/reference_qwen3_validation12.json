@@ -1,0 +1,107 @@
+{
+  "correct": {
+    "correct": 10,
+    "total": 12,
+    "rate": 0.8333333333333334
+  },
+  "exact": {
+    "correct": 10,
+    "total": 12,
+    "rate": 0.8333333333333334
+  },
+  "executed": {
+    "correct": 12,
+    "total": 12,
+    "rate": 1.0
+  },
+  "program_exact": {
+    "correct": 8,
+    "total": 12,
+    "rate": 0.6666666666666666
+  },
+  "full_evidence": {
+    "correct": 12,
+    "total": 12,
+    "rate": 1.0
+  },
+  "hit_generation_limit": {
+    "correct": 0,
+    "total": 12,
+    "rate": 0.0
+  },
+  "by_steps": {
+    "1": {
+      "accuracy": {
+        "correct": 9,
+        "total": 10,
+        "rate": 0.9
+      },
+      "under_generation": {
+        "correct": 0,
+        "total": 10,
+        "rate": 0.0
+      }
+    },
+    "2": {
+      "accuracy": {
+        "correct": 1,
+        "total": 2,
+        "rate": 0.5
+      },
+      "under_generation": {
+        "correct": 1,
+        "total": 2,
+        "rate": 0.5
+      }
+    },
+    "3+": {
+      "accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "under_generation": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      }
+    },
+    "2+": {
+      "accuracy": {
+        "correct": 1,
+        "total": 2,
+        "rate": 0.5
+      },
+      "under_generation": {
+        "correct": 1,
+        "total": 2,
+        "rate": 0.5
+      }
+    }
+  },
+  "gold_step_distribution": {
+    "1": 10,
+    "2": 2
+  },
+  "predicted_step_distribution": {
+    "1": 11,
+    "2": 1
+  },
+  "error_counts": {
+    "too_few_steps": 1,
+    "wrong_operations": 1
+  },
+  "length_errors": {
+    "fewer": 1,
+    "equal": 1
+  },
+  "full_evidence_errors": {
+    "total": 2,
+    "different_operation_sequence": 2,
+    "same_operation_sequence": 0,
+    "details": {
+      "too_few_steps": 1,
+      "wrong_operations": 1
+    }
+  }
+}

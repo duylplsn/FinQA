@@ -1,0 +1,123 @@
+{
+  "splits": {
+    "train": {
+      "samples": 6251,
+      "missing": {
+        "question": 0,
+        "pre_text": 0,
+        "table": 0,
+        "post_text": 0,
+        "program": 0,
+        "exe_ans": 0
+      },
+      "duplicate_ids": 0,
+      "duplicate_inputs": 57,
+      "steps_annotated": {
+        "1": 3717,
+        "2": 2013,
+        "3": 331,
+        "4": 94,
+        "5": 90,
+        "6": 6
+      },
+      "steps_program": {
+        "1": 3717,
+        "2": 2013,
+        "3": 331,
+        "4": 94,
+        "5": 90,
+        "6": 6
+      }
+    },
+    "validation": {
+      "samples": 883,
+      "missing": {
+        "question": 0,
+        "pre_text": 0,
+        "table": 0,
+        "post_text": 0,
+        "program": 0,
+        "exe_ans": 0
+      },
+      "duplicate_ids": 0,
+      "duplicate_inputs": 7,
+      "steps_annotated": {
+        "1": 523,
+        "2": 287,
+        "3": 43,
+        "4": 14,
+        "5": 16
+      },
+      "steps_program": {
+        "1": 523,
+        "2": 287,
+        "3": 43,
+        "4": 14,
+        "5": 16
+      }
+    },
+    "test": {
+      "samples": 1147,
+      "missing": {
+        "question": 0,
+        "pre_text": 0,
+        "table": 0,
+        "post_text": 0,
+        "program": 0,
+        "exe_ans": 0
+      },
+      "duplicate_ids": 0,
+      "duplicate_inputs": 9,
+      "steps_annotated": {
+        "1": 654,
+        "2": 409,
+        "3": 55,
+        "4": 10,
+        "5": 19
+      },
+      "steps_program": {
+        "1": 654,
+        "2": 409,
+        "3": 55,
+        "4": 10,
+        "5": 19
+      }
+    }
+  },
+  "samples": 8281,
+  "duplicate_inputs_within_splits": {
+    "correct": 73,
+    "total": 8281,
+    "rate": 0.008815360463712112
+  },
+  "cross_split_overlaps": {
+    "train/validation": {
+      "ids": 0,
+      "inputs": 0
+    },
+    "train/test": {
+      "ids": 0,
+      "inputs": 0
+    },
+    "validation/test": {
+      "ids": 0,
+      "inputs": 0
+    }
+  },
+  "one_or_two_steps": {
+    "correct": 7603,
+    "total": 8281,
+    "rate": 0.9181258302137423
+  },
+  "three_or_more_steps": {
+    "correct": 678,
+    "total": 8281,
+    "rate": 0.0818741697862577
+  },
+  "answer_representation_example": {
+    "question": "what is the the interest expense in 2009?",
+    "answer": "380",
+    "exe_ans": 3.8,
+    "program": "divide(100, 100), divide(3.8, #0)"
+  }
+}

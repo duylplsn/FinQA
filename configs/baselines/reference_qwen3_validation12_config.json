@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3-4B-GGUF",
+  "model_revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "quantization": "Q4_K_M",
+  "adapter": "Tanatas298/qwen3-4b-finqa-lora",
+  "adapter_revision": "6e5e8ee0981257b556bd881037aecfd9ff97e497",
+  "execution": "llama.cpp b12864, CPU",
+  "scoring": "official_finqa_exact",
+  "split": "validation",
+  "examples": 12
+}

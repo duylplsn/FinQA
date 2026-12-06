@@ -1,0 +1,16 @@
+{
+  "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+  "scoring": "official_finqa_exact",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "training_size": 6251,
+  "epochs": 2,
+  "accumulation": 8,
+  "k": 20,
+  "retriever": "multistep",
+  "max_prompt": 1536,
+  "new_tokens": 128,
+  "limit": null,
+  "batch_size": 2
+}
