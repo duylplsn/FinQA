@@ -36,7 +36,7 @@
     "preliminary_split_manifest": "configs/baselines/split_ids.json"
   },
   "final_experiment": {
-    "notebook": "notebooks/FinQA_Kaggle_v1.ipynb",
+    "notebook": "notebooks/FinQA_Experiment.ipynb",
     "notebook_version": 1,
     "accelerator": "NVIDIA Tesla T4",
     "model": "Qwen/Qwen2.5-1.5B-Instruct",
